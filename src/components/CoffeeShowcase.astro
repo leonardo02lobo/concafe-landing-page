@@ -17,11 +17,11 @@ import { coffeeLines } from '../data/coffees';
     <div class="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
       {coffeeLines.map((coffee, index) => (
         <article
-          class="coffee-card group relative flex flex-col overflow-hidden rounded-2xl border border-cream-border bg-parchment/60 p-4 transition-all duration-300 hover:-translate-y-1.5 hover:border-concafe-navy/40 hover:bg-white hover:shadow-xl hover:shadow-espresso/10"
+          class="coffee-card group relative flex flex-col overflow-hidden rounded-3xl border border-concafe-navy/20 bg-concafe-navy p-4 text-parchment transition-all duration-300 hover:-translate-y-2 hover:border-gold/60 hover:bg-[#073E6B] hover:shadow-xl hover:shadow-concafe-navy/25"
           data-reveal
           data-reveal-delay={String(index * 90)}
         >
-          <div class="relative aspect-[4/3] overflow-hidden rounded-xl bg-espresso/10">
+          <div class="relative aspect-[4/3] overflow-hidden rounded-2xl bg-espresso/20">
             <Image
               src={coffee.image}
               alt={coffee.imageAlt}
@@ -30,10 +30,10 @@ import { coffeeLines } from '../data/coffees';
               sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
             />
             <div
-              class="pointer-events-none absolute inset-0 bg-gradient-to-t from-espresso/70 via-espresso/10 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+              class="pointer-events-none absolute inset-0 bg-gradient-to-t from-espresso/80 via-espresso/15 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"
               aria-hidden="true"
             ></div>
-            <span class="absolute top-3 left-3 rounded-full bg-white/95 px-3 py-1 text-xs font-semibold text-concafe-navy shadow-xs backdrop-blur-xs">
+            <span class="absolute top-3 left-3 rounded-full bg-burgundy px-3.5 py-1 text-xs font-semibold text-white shadow-sm">
               {coffee.roast}
             </span>
             <span class="pointer-events-none absolute right-3 bottom-3 left-3 translate-y-2 text-xs font-medium text-parchment opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
@@ -41,38 +41,38 @@ import { coffeeLines } from '../data/coffees';
             </span>
           </div>
 
-          <div class="mt-4 flex flex-1 flex-col">
+          <div class="mt-4 flex flex-1 flex-col px-1">
             <div class="flex items-center justify-between gap-2">
-              <h3 class="font-display text-xl font-semibold text-espresso transition-colors group-hover:text-burgundy">
+              <h3 class="font-display text-xl font-semibold text-white transition-colors group-hover:text-gold">
                 {coffee.name}
               </h3>
               <div
-                class="flex items-center gap-1 rounded-full bg-white px-2.5 py-1 ring-1 ring-cream-border"
+                class="flex items-center gap-1 rounded-full bg-white/12 px-2.5 py-1 ring-1 ring-white/20"
                 aria-label={`Intensidad ${coffee.intensity} de 5`}
                 title={`Intensidad ${coffee.intensity}/5`}
               >
                 {Array.from({ length: 5 }).map((_, idx) => (
                   <span
                     class={`h-2 w-2 rounded-full transition-transform duration-300 group-hover:scale-110 ${
-                      idx < coffee.intensity ? 'bg-burgundy' : 'bg-cream-border'
+                      idx < coffee.intensity ? 'bg-gold' : 'bg-white/25'
                     }`}
                   />
                 ))}
               </div>
             </div>
 
-            <p class="mt-2 text-sm font-medium text-concafe-navy">
+            <p class="mt-2 text-sm font-medium text-gold">
               {coffee.notes}
             </p>
-            <p class="mt-2 flex-1 text-sm leading-relaxed text-espresso/75">
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-parchment/85">
               {coffee.description}
             </p>
 
-            <div class="mt-4 border-t border-cream-border/80 pt-3">
+            <div class="mt-4 border-t border-white/15 pt-3">
               <button
                 type="button"
                 aria-expanded="false"
-                class="brew-toggle flex w-full items-center justify-between text-xs font-semibold text-roast transition-colors hover:text-burgundy"
+                class="brew-toggle flex w-full items-center justify-between text-xs font-semibold text-parchment transition-colors hover:text-gold"
               >
                 <span>Preparación recomendada</span>
                 <svg
@@ -89,7 +89,7 @@ import { coffeeLines } from '../data/coffees';
                 </svg>
               </button>
               <div class="brew-panel grid grid-rows-[0fr] transition-[grid-template-rows] duration-300 ease-out">
-                <p class="overflow-hidden pt-0 text-xs leading-relaxed text-espresso/80">
+                <p class="overflow-hidden pt-0 text-xs leading-relaxed text-parchment/90">
                   <span class="block pt-2">{coffee.brewMethod}</span>
                 </p>
               </div>
