@@ -1,0 +1,27 @@
+---
+interface Props {
+  variant?: 'light' | 'dark';
+  class?: string;
+}
+
+const { variant = 'light', class: className = '' } = Astro.props;
+const redColor = variant === 'dark' ? '#FF4D45' : '#C81912';
+const navyColor = variant === 'dark' ? '#FAF7F2' : '#113E78';
+---
+
+<span class={`inline-flex flex-col leading-none select-none ${className}`}>
+  <span class="relative inline-flex items-baseline font-display text-2xl font-extrabold tracking-tight sm:text-[1.65rem]" style={`color: ${redColor};`}>
+    <span>Concafé</span>
+    <svg
+      class="ml-0.5 h-2.5 w-2.5 self-start opacity-90"
+      viewBox="0 0 16 16"
+      fill="currentColor"
+      aria-hidden="true"
+    >
+      <ellipse cx="8" cy="8" rx="4.5" ry="6.5" transform="rotate(-25 8 8)" />
+    </svg>
+  </span>
+  <span class="mt-0.5 text-[11px] font-semibold italic tracking-wide" style={`color: ${navyColor};`}>
+    Puro Café Andino
+  </span>
+</span>

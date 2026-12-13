@@ -1,0 +1,72 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = 'Café Concafé | Tradición Cafetera del Táchira desde 1981',
+  description = 'Descubre Café Concafé: granos andinos de altura cultivados y tostados en Bramón, Estado Táchira, Venezuela. Líneas Gourmet, Premium, Intenso y Endulzado.',
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#1C0F0A" />
+    <title>{title}</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="min-h-screen antialiased selection:bg-burgundy selection:text-white">
+    <slot />
+    <script>
+      const revealElements = document.querySelectorAll<HTMLElement>('[data-reveal]');
+
+      if (revealElements.length > 0 && 'IntersectionObserver' in window) {
+        const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        if (prefersReduced) {
+          revealElements.forEach((el) => el.classList.add('is-visible'));
+        } else {
+          const observer = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add('is-visible');
+                } else if (entry.boundingClientRect.top > 0) {
+                  // Reset when element leaves below the viewport so it animates on each downward scroll
+                  entry.target.classList.remove('is-visible');
+                }
+              });
+            },
+            {
+              threshold: 0.12,
+              rootMargin: '0px 0px -40px 0px',
+            },
+          );
+
+          revealElements.forEach((el) => {
+            const delay = el.dataset.revealDelay;
+            if (delay) {
+              el.style.setProperty('--reveal-delay', `${delay}ms`);
+            }
+            observer.observe(el);
+          });
+        }
+      } else {
+        revealElements.forEach((el) => el.classList.add('is-visible'));
+      }
+    </script>
+  </body>
+</html>

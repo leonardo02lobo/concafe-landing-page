@@ -1,0 +1,26 @@
+{
+  "brand": "Café Concafé (Café Continental, C.A.)",
+  "tagline": "Puro Café Andino",
+  "origin": "Bramón / Rubio, Estado Táchira, Venezuela (1985)",
+  "sources": [
+    {
+      "file": "assets/concafe-trt-maxres.jpg",
+      "sourceUrl": "https://www.youtube.com/watch?v=bWNcNtCzhoQ",
+      "description": "Entrevista Encuentro Empresarial TRT con el logotipo oficial de Concafé - Puro Café Andino"
+    },
+    {
+      "file": "assets/concafe-albaciudad.jpg",
+      "sourceUrl": "https://albaciudad.org/2017/03/concafe-elevara-planes-de-produccion-nacional-con-miras-a-la-exportacion-en-2017/",
+      "description": "Fotografía de taza de café y granos tostados del artículo sobre Concafé en Alba Ciudad"
+    }
+  ],
+  "palette": {
+    "concafeRed": "#F6231A",
+    "concafeRedAccessible": "#C81912",
+    "concafeNavy": "#113E78",
+    "espresso": "#1C0F0A",
+    "roast": "#4A2518",
+    "gold": "#C8923A",
+    "parchment": "#FAF7F2"
+  }
+}

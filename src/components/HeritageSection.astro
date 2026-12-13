@@ -1,0 +1,57 @@
+---
+import { Image } from 'astro:assets';
+import heritageImg from '../assets/heritage-tachira.jpg';
+import concafeCupImg from '../assets/concafe-albaciudad.jpg';
+---
+
+<section id="historia" class="border-y border-cream-border bg-parchment py-20 sm:py-24">
+  <div class="mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:gap-16">
+    <div class="relative lg:col-span-6" data-reveal>
+      <div class="aspect-[4/3] overflow-hidden rounded-lg bg-espresso/5">
+        <Image
+          src={heritageImg}
+          alt="Cosecha de cerezas maduras de café y granos tostados en Bramón, Estado Táchira"
+          class="h-full w-full object-cover"
+          widths={[600, 960]}
+          sizes="(max-width: 1024px) 100vw, 50vw"
+        />
+      </div>
+      <div class="mt-4 overflow-hidden rounded-lg border-4 border-parchment shadow-md sm:absolute sm:-bottom-6 sm:-right-4 sm:mt-0 sm:w-52">
+        <Image
+          src={concafeCupImg}
+          alt="Taza de café recién colado sobre granos tostados"
+          class="aspect-[3/2] h-full w-full object-cover"
+          widths={[300, 480]}
+          sizes="208px"
+        />
+      </div>
+    </div>
+
+    <div class="max-w-[60ch] lg:col-span-6" data-reveal data-reveal-delay="120">
+      <h2 class="font-display text-3xl font-semibold tracking-tight text-espresso sm:text-4xl">
+        Más de cuatro décadas de tradición andina
+      </h2>
+      <p class="mt-5 text-base leading-relaxed text-espresso/85">
+        Fundada el 5 de febrero de 1981 en Bramón, municipio Junín del estado Táchira, Café Continental C.A. dio vida a Concafé con una convicción clara: honrar el trabajo de las familias caficultoras de nuestra montaña.
+      </p>
+      <p class="mt-4 text-base leading-relaxed text-espresso/85">
+        Acompañamos cada etapa desde la semilla hasta el tostado en nuestra planta de La Pedregosa, preservando el carácter limpio y aromático que distingue al café tachirense.
+      </p>
+
+      <dl class="mt-8 grid grid-cols-2 gap-6 border-t border-cream-border pt-6 sm:grid-cols-3">
+        <div>
+          <dt class="text-sm text-roast/80">Lema</dt>
+          <dd class="mt-1 font-display text-xl font-semibold italic text-concafe-navy">Puro Café Andino</dd>
+        </div>
+        <div>
+          <dt class="text-sm text-roast/80">Origen</dt>
+          <dd class="mt-1 font-display text-2xl font-semibold text-espresso">Bramón</dd>
+        </div>
+        <div class="col-span-2 sm:col-span-1">
+          <dt class="text-sm text-roast/80">Región</dt>
+          <dd class="mt-1 font-display text-2xl font-semibold text-espresso">Táchira</dd>
+        </div>
+      </dl>
+    </div>
+  </div>
+</section>

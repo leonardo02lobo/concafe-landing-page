@@ -1,0 +1,60 @@
+---
+import { Image } from 'astro:assets';
+import { coffeeLines } from '../data/coffees';
+---
+
+<section id="cafes" class="bg-white py-20 sm:py-24">
+  <div class="mx-auto max-w-6xl px-5 sm:px-8">
+    <div class="max-w-2xl" data-reveal>
+      <h2 class="font-display text-3xl font-semibold tracking-tight text-espresso sm:text-4xl">
+        Nuestros cafés
+      </h2>
+      <p class="mt-3 text-base leading-relaxed text-roast/85 sm:text-lg">
+        Cuatro perfiles de tueste pensados para acompañar cada momento del día, desde filtrados suaves hasta espressos con cuerpo.
+      </p>
+    </div>
+
+    <div class="mt-12 grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
+      {coffeeLines.map((coffee, index) => (
+        <article
+          class="group flex flex-col"
+          data-reveal
+          data-reveal-delay={String(index * 90)}
+        >
+          <div class="aspect-[4/3] overflow-hidden rounded-lg bg-parchment">
+            <Image
+              src={coffee.image}
+              alt={coffee.imageAlt}
+              class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+              widths={[400, 680]}
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+            />
+          </div>
+
+          <div class="mt-5 flex items-center justify-between gap-2 border-b border-cream-border pb-3">
+            <span class="text-sm font-semibold text-concafe-navy">{coffee.roast}</span>
+            <div class="flex items-center gap-1" aria-label={`Intensidad ${coffee.intensity} de 5`}>
+              {Array.from({ length: 5 }).map((_, idx) => (
+                <span
+                  class={`h-2 w-2 rounded-full ${
+                    idx < coffee.intensity ? 'bg-burgundy' : 'bg-cream-border'
+                  }`}
+                />
+              ))}
+            </div>
+          </div>
+
+          <h3 class="mt-4 font-display text-xl font-semibold text-espresso">
+            {coffee.name}
+          </h3>
+          <p class="mt-1.5 text-sm font-medium text-roast">
+            {coffee.notes}
+          </p>
+          <p class="mt-2.5 text-sm leading-relaxed text-espresso/75">
+            {coffee.description}
+          </p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
