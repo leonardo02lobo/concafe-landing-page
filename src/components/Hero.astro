@@ -1,19 +1,19 @@
 ---
 import { Image } from 'astro:assets';
-import heroCoffeeImg from '../assets/hero-coffee.jpg';
+import heroCoffeeImg from '../assets/datos-sobre-el-cafe.jpg';
 ---
 
 <section class="relative isolate overflow-hidden bg-espresso text-white">
   <Image
     src={heroCoffeeImg}
-    alt="Taza de café espresso Concafé recién servido frente a las montañas cafeteras del Táchira al amanecer"
+    alt="Taza de café negro humeante y granos tostados de Café Concafé"
     class="absolute inset-0 -z-20 h-full w-full object-cover object-center"
-    widths={[800, 1440, 1920]}
+    widths={[800, 1080, 1440]}
     sizes="100vw"
     loading="eager"
   />
   <div
-    class="absolute inset-0 -z-10 bg-gradient-to-r from-espresso/92 via-espresso/72 to-espresso/30"
+    class="absolute inset-0 -z-10 bg-gradient-to-r from-espresso/92 via-espresso/75 to-espresso/35"
     aria-hidden="true"
   ></div>
 
@@ -23,12 +23,12 @@ import heroCoffeeImg from '../assets/hero-coffee.jpg';
         Del corazón del Táchira a tu taza.
       </h1>
       <p class="mt-5 max-w-md text-base leading-relaxed text-parchment/90 sm:text-lg">
-        Desde 1981 en Bramón, tostamos granos andinos de altura seleccionados junto a nuestros caficultores para ofrecer una taza honesta y aromática.
+        Orgullosamente tachirenses con más de 40 años de tradición. Tostamos puro café andino desde Bramón para acompañar cada mañana en Venezuela.
       </p>
       <div class="mt-8 flex flex-wrap items-center gap-4">
         <a
           href="#cafes"
-          class="inline-flex items-center justify-center rounded-full bg-burgundy px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-roast"
+          class="inline-flex items-center justify-center rounded-full bg-burgundy px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-concafe-navy"
         >
           Explorar nuestros cafés
         </a>

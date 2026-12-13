@@ -1,8 +1,8 @@
 import type { ImageMetadata } from 'astro';
-import gourmetImg from '../assets/coffee-gourmet.jpg';
-import premiumImg from '../assets/coffee-premium.jpg';
-import intensoImg from '../assets/coffee-intenso.jpg';
-import endulzadoImg from '../assets/coffee-endulzado.jpg';
+import expocafeImg from '../assets/expocafe-rubio.jpg';
+import mercafacilImg from '../assets/mercafacil-bodegon.jpg';
+import empaqueImg from '../assets/concafe-empaque-popular.jpg';
+import datosCafeImg from '../assets/datos-sobre-el-cafe.jpg';
 
 export interface CoffeeLine {
   id: string;
@@ -17,47 +17,47 @@ export interface CoffeeLine {
 
 export const coffeeLines: CoffeeLine[] = [
   {
+    id: 'clasico',
+    name: 'Concafé Clásico',
+    roast: 'Tueste tradicional',
+    intensity: 4,
+    notes: 'Aroma familiar, cuerpo redondo y sabor balanceado',
+    description:
+      'Nuestro empaque icónico de rayas azules y blancas que ha acompañado las mañanas tachirenses por más de 40 años.',
+    image: empaqueImg,
+    imageAlt: 'Empaque clásico de rayas azules y blancas de Café Concafé en presentación oficial',
+  },
+  {
     id: 'gourmet',
     name: 'Concafé Gourmet',
     roast: 'Tueste medio-claro',
     intensity: 3,
-    notes: 'Cítricos suaves, caramelo y miel andina',
+    notes: 'Notas limpias, dulzor andino y acidez brillante',
     description:
-      'Selección de granos lavados de altura del Táchira, pensada para métodos de filtrado que resaltan su aroma limpio y acidez brillante.',
-    image: gourmetImg,
-    imageAlt: 'Jarra de café filtrado Concafé Gourmet junto a granos tostados sobre piedra clara',
-  },
-  {
-    id: 'premium',
-    name: 'Concafé Premium',
-    roast: 'Tueste medio',
-    intensity: 4,
-    notes: 'Cacao tostado, nuez y cuerpo equilibrado',
-    description:
-      'Nuestro clásico de todos los días: balance perfecto entre dulzor natural y cuerpo redondo para disfrutar solo o con leche.',
-    image: premiumImg,
-    imageAlt: 'Taza de café Concafé Premium con cuchara de latón y café recién molido sobre madera',
+      'Granos de altura del Táchira en nuestra línea Gourmet de empaque azul, ideal para disfrutar métodos filtrados.',
+    image: expocafeImg,
+    imageAlt: 'Líneas Concafé Gourmet y Clásico exhibidas en Expocafé Rubio, Estado Táchira',
   },
   {
     id: 'intenso',
     name: 'Concafé Intenso',
     roast: 'Tueste oscuro',
     intensity: 5,
-    notes: 'Chocolate amargo, especias y crema densa',
+    notes: 'Cacao profundo, crema densa y carácter firme',
     description:
-      'Tueste profundo para paladares que buscan carácter firme, aroma persistente y una extracción con cuerpo en espresso o greca.',
-    image: intensoImg,
-    imageAlt: 'Taza demitasse de espresso Concafé Intenso rodeada de granos de tueste oscuro',
+      'Tueste pronunciado para quienes prefieren una taza con mayor cuerpo, aroma persistente y extracción vigorosa.',
+    image: datosCafeImg,
+    imageAlt: 'Taza de café negro humeante junto a granos tostados de Café Concafé',
   },
   {
-    id: 'endulzado',
-    name: 'Concafé Endulzado',
-    roast: 'Tueste tradicional',
-    intensity: 3,
-    notes: 'Caña dulce, tostado suave y calidez de hogar',
+    id: 'premium',
+    name: 'Concafé Premium',
+    roast: 'Tueste medio',
+    intensity: 4,
+    notes: 'Caramelo suave, nuez tostada y equilibrio en taza',
     description:
-      'Inspirado en el cafecito venezolano de la mañana: listo para preparar una taza reconfortante con dulzor tradicional.',
-    image: endulzadoImg,
-    imageAlt: 'Cafecito tradicional Concafé Endulzado junto a papelón y granos tostados',
+      'Selección especial pensada para compartir en casa o en encuentros cafeteros, presente en los principales anaqueles de la región.',
+    image: mercafacilImg,
+    imageAlt: 'Presentación de productos Café Concafé en degustación comercial',
   },
 ];
