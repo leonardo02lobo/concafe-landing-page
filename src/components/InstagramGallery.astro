@@ -1,0 +1,99 @@
+---
+import { Image } from 'astro:assets';
+import expocafeImg from '../assets/expocafe-rubio.jpg';
+import seoconfImg from '../assets/seoconf-2026.jpg';
+import sanCristobalImg from '../assets/san-cristobal-historia.jpg';
+import empaqueImg from '../assets/concafe-empaque-popular.jpg';
+import mercafacilImg from '../assets/mercafacil-bodegon.jpg';
+import datosCafeImg from '../assets/datos-sobre-el-cafe.jpg';
+
+const posts = [
+  {
+    image: expocafeImg,
+    alt: 'Stand de Café Concafé en Expocafé Rubio 2026',
+    caption: 'Expocafé Rubio 2026',
+    url: 'https://www.instagram.com/carrillojackson/reel/DgXUWYAtIMZ/?hl=es',
+  },
+  {
+    image: seoconfImg,
+    alt: 'Equipo Concafé en SEOCONF 2026',
+    caption: 'Presencia en SEOCONF',
+    url: 'https://www.instagram.com/cafe_concafe/p/DgoPQE_gF_K/?hl=es',
+  },
+  {
+    image: sanCristobalImg,
+    alt: 'Historia del café en San Cristóbal por Concafé',
+    caption: 'Historia cafetera de San Cristóbal',
+    url: 'https://www.instagram.com/cafe_concafe/p/Df7TfT-pRwO/?hl=es',
+  },
+  {
+    image: empaqueImg,
+    alt: 'Empaque clásico Concafé en La Popular Supermercado',
+    caption: 'Nuestro empaque clásico',
+    url: 'https://www.instagram.com/cafe_concafe/p/DfSjvn4mXlZ/?hl=es',
+  },
+  {
+    image: mercafacilImg,
+    alt: 'Degustación de Café Concafé en Mercafácil Bodegón',
+    caption: 'Degustación en Mercafácil',
+    url: 'https://www.instagram.com/cafe_concafe/reel/DeKH8ycxmyu/?hl=es',
+  },
+  {
+    image: datosCafeImg,
+    alt: '4 Datos sobre el café por Café Concafé',
+    caption: 'Cultura y datos del café',
+    url: 'https://www.instagram.com/cafe_concafe/p/Dd3w6VgkQa4/?hl=es',
+  },
+];
+---
+
+<section id="instagram" class="bg-parchment/60 py-20 sm:py-24">
+  <div class="mx-auto max-w-6xl px-5 sm:px-8">
+    <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end" data-reveal>
+      <div class="max-w-xl">
+        <h2 class="font-display text-3xl font-semibold tracking-tight text-espresso sm:text-4xl">
+          Desde nuestro Instagram
+        </h2>
+        <p class="mt-3 text-base leading-relaxed text-roast/85 sm:text-lg">
+          Momentos recientes, ferias cafeteras y tradición tachirense compartidos en @cafe_concafe.
+        </p>
+      </div>
+      <a
+        href="https://www.instagram.com/cafe_concafe/?hl=es"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex w-fit items-center gap-2 rounded-full border border-concafe-navy/25 bg-white px-5 py-2.5 text-sm font-semibold text-concafe-navy transition-colors hover:border-burgundy hover:bg-burgundy hover:text-white"
+      >
+        <span>Seguir a @cafe_concafe</span>
+      </a>
+    </div>
+
+    <div class="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
+      {posts.map((post, idx) => (
+        <a
+          href={post.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="group relative aspect-square overflow-hidden rounded-2xl border border-cream-border bg-white shadow-xs transition-all duration-300 hover:-translate-y-1 hover:border-concafe-navy/40 hover:shadow-lg"
+          data-reveal
+          data-reveal-delay={String(idx * 60)}
+        >
+          <Image
+            src={post.image}
+            alt={post.alt}
+            class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+            widths={[320, 480]}
+            sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 16vw"
+          />
+          <div
+            class="absolute inset-0 flex items-end bg-gradient-to-t from-espresso/85 via-espresso/20 to-transparent p-3 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+          >
+            <span class="text-xs font-medium leading-snug text-parchment">
+              {post.caption}
+            </span>
+          </div>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>
