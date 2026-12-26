@@ -28,12 +28,24 @@ const instagramUrl = 'https://www.instagram.com/cafe_concafe/?hl=es';
         href={instagramUrl}
         target="_blank"
         rel="noopener noreferrer"
-        class="inline-flex items-center gap-2 rounded-full border border-espresso/20 px-4 py-1.5 text-sm font-medium text-espresso transition-colors hover:border-burgundy hover:bg-burgundy hover:text-white"
+        class="inline-flex items-center gap-2 rounded-full border border-espresso/20 bg-white px-4 py-1.5 text-sm font-medium text-espresso transition-colors hover:border-burgundy hover:bg-burgundy hover:text-white"
       >
-        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-          <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
-          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+        <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+          <defs>
+            <radialGradient id="ig-grad-desktop" cx="30%" cy="107%" r="150%">
+              <stop offset="0%" stop-color="#fdf497" />
+              <stop offset="5%" stop-color="#fdf497" />
+              <stop offset="45%" stop-color="#fd5949" />
+              <stop offset="60%" stop-color="#d6249f" />
+              <stop offset="90%" stop-color="#285AEB" />
+            </radialGradient>
+          </defs>
+          <rect width="24" height="24" rx="6" fill="url(#ig-grad-desktop)" />
+          <path
+            d="M12 6.865a5.135 5.135 0 1 0 0 10.27 5.135 5.135 0 0 0 0-10.27Zm0 8.468a3.333 3.333 0 1 1 0-6.666 3.333 3.333 0 0 1 0 6.666Zm6.538-8.671a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0Z"
+            fill="#fff"
+          />
+          <rect x="4.3" y="4.3" width="15.4" height="15.4" rx="4.2" fill="none" stroke="#fff" stroke-width="1.65" />
         </svg>
         <span>@cafe_concafe</span>
       </a>
@@ -73,6 +85,23 @@ const instagramUrl = 'https://www.instagram.com/cafe_concafe/?hl=es';
         rel="noopener noreferrer"
         class="mt-1 inline-flex w-fit items-center gap-2 rounded-full bg-burgundy px-4 py-2 text-sm font-medium text-white"
       >
+        <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+          <defs>
+            <radialGradient id="ig-grad-mobile" cx="30%" cy="107%" r="150%">
+              <stop offset="0%" stop-color="#fdf497" />
+              <stop offset="5%" stop-color="#fdf497" />
+              <stop offset="45%" stop-color="#fd5949" />
+              <stop offset="60%" stop-color="#d6249f" />
+              <stop offset="90%" stop-color="#285AEB" />
+            </radialGradient>
+          </defs>
+          <rect width="24" height="24" rx="6" fill="url(#ig-grad-mobile)" />
+          <path
+            d="M12 6.865a5.135 5.135 0 1 0 0 10.27 5.135 5.135 0 0 0 0-10.27Zm0 8.468a3.333 3.333 0 1 1 0-6.666 3.333 3.333 0 0 1 0 6.666Zm6.538-8.671a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0Z"
+            fill="#fff"
+          />
+          <rect x="4.3" y="4.3" width="15.4" height="15.4" rx="4.2" fill="none" stroke="#fff" stroke-width="1.65" />
+        </svg>
         <span>Seguir a @cafe_concafe</span>
       </a>
     </nav>
