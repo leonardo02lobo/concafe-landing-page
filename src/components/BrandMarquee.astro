@@ -1,0 +1,20 @@
+---
+const items = [
+  'Puro Café Andino',
+  'Orgullosamente Tachirense',
+  'Bramón, Estado Táchira',
+  'Desde 1981',
+  '@cafe_concafe',
+];
+---
+
+<div class="marquee-wrapper relative overflow-hidden border-y border-concafe-navy/20 bg-concafe-navy py-3 text-white">
+  <div class="marquee-track flex items-center gap-8 text-xs font-semibold tracking-[0.14em] uppercase sm:text-sm">
+    {[...items, ...items, ...items, ...items].map((label) => (
+      <span class="flex shrink-0 items-center gap-8">
+        <span>{label}</span>
+        <span class="h-1.5 w-1.5 rounded-full bg-burgundy" aria-hidden="true"></span>
+      </span>
+    ))}
+  </div>
+</div>

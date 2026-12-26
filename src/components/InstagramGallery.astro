@@ -47,14 +47,14 @@ const posts = [
 ];
 ---
 
-<section id="instagram" class="bg-parchment/60 py-20 sm:py-24">
+<section id="instagram" class="bg-white py-20 sm:py-24">
   <div class="mx-auto max-w-6xl px-5 sm:px-8">
     <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end" data-reveal>
       <div class="max-w-xl">
-        <h2 class="font-display text-3xl font-semibold tracking-tight text-espresso sm:text-4xl">
+        <h2 class="font-display text-3xl font-semibold tracking-tight text-concafe-navy sm:text-4xl">
           Desde nuestro Instagram
         </h2>
-        <p class="mt-3 text-base leading-relaxed text-roast/85 sm:text-lg">
+        <p class="mt-3 text-base leading-relaxed text-espresso/75 sm:text-lg">
           Momentos recientes, ferias cafeteras y tradición tachirense compartidos en @cafe_concafe.
         </p>
       </div>
@@ -74,9 +74,9 @@ const posts = [
           href={post.url}
           target="_blank"
           rel="noopener noreferrer"
-          class="group relative aspect-square overflow-hidden rounded-2xl border border-cream-border bg-white shadow-xs transition-all duration-300 hover:-translate-y-1 hover:border-concafe-navy/40 hover:shadow-lg"
-          data-reveal
-          data-reveal-delay={String(idx * 60)}
+          class="group relative aspect-square overflow-hidden rounded-2xl border border-ice-border bg-ice shadow-xs transition-all duration-300 hover:-translate-y-1 hover:border-concafe-navy/45 hover:shadow-lg"
+          data-reveal="curtain"
+          data-reveal-delay={String(idx * 65)}
         >
           <Image
             src={post.image}
@@ -86,9 +86,9 @@ const posts = [
             sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 16vw"
           />
           <div
-            class="absolute inset-0 flex items-end bg-gradient-to-t from-espresso/85 via-espresso/20 to-transparent p-3 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+            class="absolute inset-0 flex items-end bg-gradient-to-t from-navy-deep/90 via-concafe-navy/25 to-transparent p-3 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
           >
-            <span class="text-xs font-medium leading-snug text-parchment">
+            <span class="text-xs font-medium leading-snug text-white">
               {post.caption}
             </span>
           </div>

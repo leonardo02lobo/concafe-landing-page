@@ -3,7 +3,7 @@ import { Image } from 'astro:assets';
 import heroCoffeeImg from '../assets/datos-sobre-el-cafe.jpg';
 ---
 
-<section class="relative isolate overflow-hidden bg-espresso text-white">
+<section class="relative isolate overflow-hidden bg-navy-deep text-white">
   <Image
     src={heroCoffeeImg}
     alt="Taza de café negro humeante y granos tostados de Café Concafé"
@@ -13,28 +13,28 @@ import heroCoffeeImg from '../assets/datos-sobre-el-cafe.jpg';
     loading="eager"
   />
   <div
-    class="absolute inset-0 -z-10 bg-gradient-to-r from-espresso/92 via-espresso/75 to-espresso/35"
+    class="absolute inset-0 -z-10 bg-gradient-to-r from-navy-deep/94 via-navy-deep/78 to-concafe-navy/35"
     aria-hidden="true"
   ></div>
 
   <div class="mx-auto flex min-h-[78vh] max-w-6xl items-center px-5 py-20 sm:px-8 lg:py-28">
     <div class="max-w-xl">
-      <h1 class="font-display text-4xl font-semibold leading-[1.12] tracking-tight text-parchment sm:text-5xl lg:text-6xl">
+      <h1 class="hero-stagger-1 font-display text-4xl font-semibold leading-[1.12] tracking-tight text-white sm:text-5xl lg:text-6xl">
         Del corazón del Táchira a tu taza.
       </h1>
-      <p class="mt-5 max-w-md text-base leading-relaxed text-parchment/90 sm:text-lg">
+      <p class="hero-stagger-2 mt-5 max-w-md text-base leading-relaxed text-white/90 sm:text-lg">
         Orgullosamente tachirenses con más de 40 años de tradición. Tostamos puro café andino desde Bramón para acompañar cada mañana en Venezuela.
       </p>
-      <div class="mt-8 flex flex-wrap items-center gap-4">
+      <div class="hero-stagger-3 mt-8 flex flex-wrap items-center gap-4">
         <a
           href="#cafes"
-          class="inline-flex items-center justify-center rounded-full bg-burgundy px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-concafe-navy"
+          class="inline-flex items-center justify-center rounded-full bg-burgundy px-7 py-3.5 text-sm font-semibold text-white shadow-md transition-colors hover:bg-concafe-red"
         >
           Explorar nuestros cafés
         </a>
         <a
           href="#historia"
-          class="inline-flex items-center justify-center rounded-full border border-parchment/40 px-6 py-3.5 text-sm font-medium text-parchment transition-colors hover:border-gold hover:text-gold"
+          class="inline-flex items-center justify-center rounded-full border border-white/50 px-6 py-3.5 text-sm font-medium text-white transition-colors hover:bg-white hover:text-concafe-navy"
         >
           Conocer el origen
         </a>
